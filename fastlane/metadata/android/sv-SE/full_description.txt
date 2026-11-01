@@ -1,0 +1,35 @@
+<h2>Funktioner</h2>
+<ul>
+<li>Modernt och lättanvänt gränssnitt</li>
+</ul>
+<h3>Alarm</h3>
+<ul>
+<li>Inställbara scheman (dagligt, veckovis, specifika veckodagar, specifika datum, datumintervall)</li>
+<li>Anpassa melodier, höjning av volym och vibrationer</li>
+<li>Anpassa längden och antalet snoozes</li>
+<li>Alarmproblem (matteproblem, repetera text, sekvenser, mer kommer)</li>
+<li>Filtrera alarm (alla, idag, imorgon, snoozade, avstängda, avklarade)</li>
+</ul>
+<h3>Klocka</h3>
+<ul>
+<li>Anpassningasbar klocka</li>
+<li>Världsklocka med relativa tidsdifferanser</li>
+<li>Sök och lägg till städer</li>
+</ul>
+<h3>Timer</h3>
+<ul>
+<li>Ställ in melodier, höjning av volym och vibrationer</li>
+<li>Timer-förinställningar</li>
+<li>Filtrera timers (alla, pågående, pausade, stoppade)</li>
+</ul>
+<h3>Stoppur</h3>
+<ul>
+<li>Varvshistorik med varvtider och förfluten tid</li>
+<li>Jämförelsevarv</li>
+</ul
+<h3>Utseende</h3>
+<ul>
+<li>Material You teman</li>
+<li>Högst anpassninsbara färgscheman</li>
+<li>Högst anpassningabara temastilar</li>
+</ul>
